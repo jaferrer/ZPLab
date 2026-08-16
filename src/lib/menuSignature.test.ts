@@ -14,6 +14,7 @@ const FLAGS: MenuFlags = {
   canUndo: true,
   canRedo: false,
   includeQuit: true,
+  odooEmbed: false,
 };
 
 const LABELS = { file: "File", edit: "Edit", help: "Help", quit: "Quit" };

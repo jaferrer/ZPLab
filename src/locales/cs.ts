@@ -451,6 +451,7 @@ const cs = {
     barcodeTooSmall: 'Modul příliš malý',
     textOverset: 'Text oříznut',
     imageMissing: 'Chybí obrázek',
+    imageDbUnbound: 'Obrázek není svázán',
     emptyContent: 'Pole prázdné',
     suspiciousChars: 'Podezřelé znaky',
     markerValueUnsafe: 'Hodnota proměnné porušuje kódování',
@@ -1080,6 +1081,13 @@ const cs = {
       zplMode: 'Režim počítání',
       zplModeSF: 'Písmena a číslice',
       zplModeSN: 'Pouze číslice',
+    },
+    imagedb: {
+      content: 'Obsah',
+      widthDots: 'Šířka',
+      heightDots: 'Výška',
+      threshold: 'Práh monochromu',
+      placeholder: 'Vložte odkaz na pole databáze',
     },
     image: {
       source: 'Zdroj obrázku',

@@ -451,6 +451,7 @@ const he = {
     barcodeTooSmall: 'מודול קטן מדי',
     textOverset: 'טקסט חתוך',
     imageMissing: 'תמונה חסרה',
+    imageDbUnbound: 'התמונה לא מקושרת',
     emptyContent: 'שדה ריק',
     suspiciousChars: 'תווים חשודים',
     markerValueUnsafe: 'ערך משתנה שובר קידוד',
@@ -1080,6 +1081,13 @@ const he = {
       zplMode: 'מצב ספירה',
       zplModeSF: 'אותיות וספרות',
       zplModeSN: 'ספרות בלבד',
+    },
+    imagedb: {
+      content: 'תוכן',
+      widthDots: 'רוחב',
+      heightDots: 'גובה',
+      threshold: 'סף מונוכרום',
+      placeholder: 'הדבק הפניה לשדה במסד הנתונים',
     },
     image: {
       source: 'מקור תמונה',

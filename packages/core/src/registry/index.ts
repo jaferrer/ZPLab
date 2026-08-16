@@ -17,6 +17,7 @@ import { box } from './box';
 import { ellipse } from './ellipse';
 import { line } from './line';
 import { image } from './image';
+import { imagedb } from './imagedb';
 import { upca } from './upca';
 import { ean8 } from './ean8';
 import { upce } from './upce';
@@ -93,6 +94,7 @@ const _ObjectRegistry = {
   ellipse,
   line,
   image,
+  imagedb,
 } satisfies ObjectRegistryMap;
 
 /** Per-type Core entries. Literal-key access catches typos; use

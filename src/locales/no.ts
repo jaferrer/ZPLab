@@ -451,6 +451,7 @@ const no = {
     barcodeTooSmall: 'Modul for liten',
     textOverset: 'Tekst avkortet',
     imageMissing: 'Bilde mangler',
+    imageDbUnbound: 'Bilde ikke bundet',
     emptyContent: 'Felt tomt',
     suspiciousChars: 'Merkelige tegn',
     markerValueUnsafe: 'Variabelverdi bryter koding',
@@ -1080,6 +1081,13 @@ const no = {
       zplMode: 'Tellemodus',
       zplModeSF: 'Bokstaver og tall',
       zplModeSN: 'Kun tall',
+    },
+    imagedb: {
+      content: 'Innhold',
+      widthDots: 'Bredde',
+      heightDots: 'Høyde',
+      threshold: 'Mono-terskel',
+      placeholder: 'Lim inn en databasefeltreferanse',
     },
     image: {
       source: 'Bildekilde',

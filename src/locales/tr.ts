@@ -451,6 +451,7 @@ const tr = {
     barcodeTooSmall: 'Modül çok küçük',
     textOverset: 'Metin kesildi',
     imageMissing: 'Resim eksik',
+    imageDbUnbound: 'Görsel bağlı değil',
     emptyContent: 'Alan boş',
     suspiciousChars: 'Şüpheli karakterler',
     markerValueUnsafe: 'Değişken değeri kodlamayı bozuyor',
@@ -1080,6 +1081,13 @@ const tr = {
       zplMode: 'Sayma modu',
       zplModeSF: 'Harfler ve rakamlar',
       zplModeSN: 'Yalnızca rakamlar',
+    },
+    imagedb: {
+      content: 'İçerik',
+      widthDots: 'Genişlik',
+      heightDots: 'Yükseklik',
+      threshold: 'Mono eşiği',
+      placeholder: 'Bir veritabanı alanı referansı yapıştırın',
     },
     image: {
       source: 'Görsel kaynağı',

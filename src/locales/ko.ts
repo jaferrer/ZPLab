@@ -451,6 +451,7 @@ const ko = {
     barcodeTooSmall: '모듈이 너무 작음',
     textOverset: '텍스트 잘림',
     imageMissing: '이미지 없음',
+    imageDbUnbound: '이미지가 바인딩되지 않음',
     emptyContent: '빈칸',
     suspiciousChars: '의심스러운 문자',
     markerValueUnsafe: '변수 값이 인코딩을 깨뜨림',
@@ -1080,6 +1081,13 @@ const ko = {
       zplMode: '카운트 모드',
       zplModeSF: '문자 및 숫자',
       zplModeSN: '숫자만',
+    },
+    imagedb: {
+      content: '내용',
+      widthDots: '너비',
+      heightDots: '높이',
+      threshold: '단색 임계값',
+      placeholder: '데이터베이스 필드 참조 붙여넣기',
     },
     image: {
       source: '이미지 소스',

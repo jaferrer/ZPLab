@@ -6,6 +6,7 @@ import { lookupBoundVariable } from "@zplab/core/lib/variableField";
 import { BarcodeObject } from "./BarcodeObject";
 import { LineObject } from "./LineObject";
 import { ImageObject } from "./ImageObject";
+import { ImageDbObject } from "./ImageDbObject";
 import { dotsToPx, pxToDots } from "@zplab/core/lib/coordinates";
 import { measureInkWidthPx } from "@zplab/core/lib/labelGeometry/measureTextDots";
 import { outlineInset } from "../../lib/shapeGeometry";
@@ -465,6 +466,7 @@ export function KonvaObject(props_: Props) {
   const shape =
     obj.type === "line" ? <LineObject {...renderProps} obj={obj} /> :
     obj.type === "image" ? <ImageObject {...renderProps} obj={obj} /> :
+    obj.type === "imagedb" ? <ImageDbObject {...renderProps} obj={obj} /> :
     BARCODE_TYPES.has(obj.type) ? <BarcodeObject {...renderProps} preBindingContent={getObjectStringContent(props_.obj) ?? ""} /> :
     <KonvaObjectInner {...renderProps} />;
 

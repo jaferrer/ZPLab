@@ -12,6 +12,7 @@ const FLAGS: MenuFlags = {
   canUndo: true,
   canRedo: false,
   includeQuit: false,
+  odooEmbed: false,
 };
 
 const ids = (m: ReturnType<typeof buildMenuModel>) => m.file.flat().map((i) => i.id);
@@ -28,6 +29,13 @@ describe("buildMenuModel", () => {
     expect(m.file).toHaveLength(5);
   });
 
+  it("disables New and Open in Odoo embed mode", () => {
+    const model = buildMenuModel(en, { ...FLAGS, odooEmbed: true });
+    expect(byId(model, "new")?.enabled).toBe(false);
+    expect(byId(model, "openDesign")?.enabled).toBe(false);
+    expect(byId(model, "importZpl")?.enabled).toBe(true);
+    expect(byId(model, "saveDesign")?.enabled).toBe(true);
+  });
   it("gates object-dependent items on hasObjects", () => {
     const m = buildMenuModel(en, { ...FLAGS, hasObjects: false });
     for (const id of ["exportZpl", "saveDesign", "print", "sendToZebra"]) {

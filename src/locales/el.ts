@@ -451,6 +451,7 @@ const el = {
     barcodeTooSmall: 'Μονάδα πολύ μικρή',
     textOverset: 'Κείμενο αποκόπηκε',
     imageMissing: 'Λείπει εικόνα',
+    imageDbUnbound: 'Η εικόνα δεν είναι συνδεδεμένη',
     emptyContent: 'Πεδίο κενό',
     suspiciousChars: 'Ύποπτοι χαρακτήρες',
     markerValueUnsafe: 'Τιμή μεταβλητής παραβιάζει κωδικοποίηση',
@@ -1080,6 +1081,13 @@ const el = {
       zplMode: 'Λειτουργία μέτρησης',
       zplModeSF: 'Γράμματα & ψηφία',
       zplModeSN: 'Μόνο ψηφία',
+    },
+    imagedb: {
+      content: 'Περιεχόμενο',
+      widthDots: 'Πλάτος',
+      heightDots: 'Ύψος',
+      threshold: 'Κατώφλι μονόχρωμου',
+      placeholder: 'Επικολλήστε αναφορά πεδίου βάσης δεδομένων',
     },
     image: {
       source: 'Πηγή εικόνας',

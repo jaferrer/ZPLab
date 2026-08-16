@@ -451,6 +451,7 @@ const en = {
     barcodeTooSmall: 'Module too small',
     textOverset: 'Text clipped',
     imageMissing: 'Image missing',
+    imageDbUnbound: 'Image not bound',
     emptyContent: 'Field is empty',
     suspiciousChars: 'Odd characters',
     markerValueUnsafe: 'Variable value breaks encoding',
@@ -1110,6 +1111,13 @@ const en = {
       zplMode: 'Counting mode',
       zplModeSF: 'Letters & digits',
       zplModeSN: 'Digits only',
+    },
+    imagedb: {
+      content: 'Content',
+      widthDots: 'Width',
+      heightDots: 'Height',
+      threshold: 'Mono threshold',
+      placeholder: 'Paste a database field reference',
     },
     image: {
       source: 'Image source',

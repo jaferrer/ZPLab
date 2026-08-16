@@ -1,6 +1,7 @@
 import { create, useStore } from 'zustand';
 import { temporal } from 'zundo';
-import { persist, createJSONStorage } from 'zustand/middleware';
+import { persist, createJSONStorage, type StateStorage } from 'zustand/middleware';
+import { isOdooMode } from '../integrations/odooMode';
 import { dirtyTracking } from './dirtyTracking';
 import type { ObjectChanges } from '@zplab/core/types/LabelObject';
 import { PRINTER_PROFILE_FIELDS, printerProfileSchema } from '@zplab/core/types/PrinterProfile';
@@ -434,6 +435,18 @@ function migrateCircleObject(obj: unknown): unknown {
   };
 }
 
+/** No-op storage adapter used in Odoo embed mode: the ZPLab document there
+ *  comes from / goes to the Odoo host over postMessage (see odooBridge.tsx),
+ *  so the design must never hydrate from or leak into `zpl-designer-session`
+ *  in `localStorage` (a stale local session could otherwise resurrect a
+ *  different template's design into the iframe). Only the persisted-document
+ *  storage is swapped; zundo's own undo/redo history is unaffected. */
+const noopStorage: StateStorage = {
+  getItem: () => null,
+  setItem: () => undefined,
+  removeItem: () => undefined,
+};
+
 /** localStorage persist subset. `thirdParty` is intentionally OUT: the
  *  build-time env (VITE_THIRD_PARTY_*) is the single source of truth. */
 export const persistPartialize = (state: LabelState) => ({
@@ -514,7 +527,7 @@ export const useLabelStore = create<LabelState>()(
       name: 'zpl-designer-session',
       version: 16,
       migrate: (persistedState, version) => migrateLegacy(persistedState, version) as LabelState,
-      storage: createJSONStorage(() => localStorage),
+      storage: createJSONStorage(() => (isOdooMode() ? noopStorage : localStorage)),
       partialize: persistPartialize,
     }
     )

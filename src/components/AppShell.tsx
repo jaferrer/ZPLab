@@ -62,6 +62,7 @@ import { useT } from "../hooks/useT";
 import { kbd } from "../lib/kbd";
 import { useGlobalShortcuts } from "../hooks/useGlobalShortcuts";
 import { useDesignFileActions } from "../hooks/useDesignFileActions";
+import { isOdooMode } from "../integrations/odooMode";
 import { useMcpBridge } from "../hooks/useMcpBridge";
 import { useCsvImportActions } from "../hooks/useCsvImportActions";
 import { useZplImportExport } from "../hooks/useZplImportExport";
@@ -228,6 +229,7 @@ export function AppShell() {
     canRedo,
     // On macOS quit lives in the app submenu (Cmd+Q), not the File section.
     includeQuit: isDesktopShell && !isMacDesktop,
+    odooEmbed: isOdooMode(),
   });
   const menuHandlers: MenuHandlers = {
     new: handleNew,

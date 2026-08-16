@@ -451,6 +451,7 @@ const ar = {
     barcodeTooSmall: 'الوحدة صغيرة جداً',
     textOverset: 'نص مقتطع',
     imageMissing: 'الصورة مفقودة',
+    imageDbUnbound: 'الصورة غير مرتبطة',
     emptyContent: 'الحقل فارغ',
     suspiciousChars: 'أحرف مريبة',
     markerValueUnsafe: 'قيمة المتغير تكسر الترميز',
@@ -1080,6 +1081,13 @@ const ar = {
       zplMode: 'وضع العد',
       zplModeSF: 'حروف وأرقام',
       zplModeSN: 'أرقام فقط',
+    },
+    imagedb: {
+      content: 'محتوى',
+      widthDots: 'العرض',
+      heightDots: 'الارتفاع',
+      threshold: 'عتبة أحادية اللون',
+      placeholder: 'لصق مرجع حقل قاعدة البيانات',
     },
     image: {
       source: 'مصدر الصورة',

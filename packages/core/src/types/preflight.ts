@@ -14,6 +14,7 @@ export type PreflightKind =
   | 'barcodeTooSmall'
   | 'textOverset'
   | 'imageMissing'
+  | 'imageDbUnbound'
   | 'suspiciousChars'
   | 'markerValueUnsafe'
   | 'markerArmFailed'
@@ -49,6 +50,9 @@ export const PREFLIGHT_SEVERITY: Record<PreflightKind, PreflightSeverity> = {
   // Warning, not error like blockTooNarrow, although both print blank: image
   // bytes may still be hydrating from storage, so the state can self-resolve.
   imageMissing: 'warning',
+  // Same tier as imageMissing: the field is unconfigured (no «odoo.image.*»
+  // marker), a normal drafting state until the user opens the {x} builder.
+  imageDbUnbound: 'warning',
   // Invisible/ambiguous chars still encode fine; they just rarely belong, so
   // warn (the payload may scan into unexpected data) rather than block.
   suspiciousChars: 'warning',

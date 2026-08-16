@@ -451,6 +451,7 @@ const bg = {
     barcodeTooSmall: 'Модулът е твърде малък',
     textOverset: 'Текст отрязан',
     imageMissing: 'Липсва изображение',
+    imageDbUnbound: 'Изображението не е обвързано',
     emptyContent: 'Полето е празно',
     suspiciousChars: 'Съмнителни знаци',
     markerValueUnsafe: 'Стойност нарушава кодирането',
@@ -1080,6 +1081,13 @@ const bg = {
       zplMode: 'Режим на броене',
       zplModeSF: 'Букви и цифри',
       zplModeSN: 'Само цифри',
+    },
+    imagedb: {
+      content: 'Съдържание',
+      widthDots: 'Ширина',
+      heightDots: 'Височина',
+      threshold: 'Праг за монохром',
+      placeholder: 'Поставете препратка към поле от базата данни',
     },
     image: {
       source: 'Източник на изображение',

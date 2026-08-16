@@ -35,6 +35,7 @@ import { boxPanel } from './box.panel';
 import { ellipsePanel } from './ellipse.panel';
 import { linePanel } from './line.panel';
 import { imagePanel } from './image.panel';
+import { imagedbPanel } from './imagedb.panel';
 
 // satisfies = exhaustiveness check; export type stays permissive.
 const _ObjectPanels = {
@@ -72,6 +73,7 @@ const _ObjectPanels = {
   ellipse: ellipsePanel,
   line: linePanel,
   image: imagePanel,
+  imagedb: imagedbPanel,
 } satisfies ObjectPanelsMap;
 
 /** Per-type PropertiesPanel components. Literal-key access catches typos; use

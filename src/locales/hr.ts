@@ -451,6 +451,7 @@ const hr = {
     barcodeTooSmall: 'Modul premali',
     textOverset: 'Tekst odrezan',
     imageMissing: 'Slika nedostaje',
+    imageDbUnbound: 'Slika nije povezana',
     emptyContent: 'Polje prazno',
     suspiciousChars: 'Sumnjivi znakovi',
     markerValueUnsafe: 'Vrijednost kvari kodiranje',
@@ -1080,6 +1081,13 @@ const hr = {
       zplMode: 'Način brojanja',
       zplModeSF: 'Slova i znamenke',
       zplModeSN: 'Samo znamenke',
+    },
+    imagedb: {
+      content: 'Sadržaj',
+      widthDots: 'Širina',
+      heightDots: 'Visina',
+      threshold: 'Prag jednobojnosti',
+      placeholder: 'Zalijepite referencu polja baze podataka',
     },
     image: {
       source: 'Izvor slike',

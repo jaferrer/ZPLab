@@ -451,6 +451,7 @@ const sr = {
     barcodeTooSmall: 'Модул превише мали',
     textOverset: 'Tekst odsečen',
     imageMissing: 'Slika nedostaje',
+    imageDbUnbound: 'Слика није повезана',
     emptyContent: 'Поље празно',
     suspiciousChars: 'Сумњиви знакови',
     markerValueUnsafe: 'Вредност квари кодирање',
@@ -1080,6 +1081,13 @@ const sr = {
       zplMode: 'Način brojanja',
       zplModeSF: 'Slova i cifre',
       zplModeSN: 'Samo cifre',
+    },
+    imagedb: {
+      content: 'Садржај',
+      widthDots: 'Ширина',
+      heightDots: 'Висина',
+      threshold: 'Праг једнобојности',
+      placeholder: 'Налепите референцу поља базе података',
     },
     image: {
       source: 'Извор слике',

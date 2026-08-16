@@ -451,6 +451,7 @@ const ro = {
     barcodeTooSmall: 'Modul prea mic',
     textOverset: 'Text trunchiat',
     imageMissing: 'Imagine lipsă',
+    imageDbUnbound: 'Imagine nelegată',
     emptyContent: 'Câmp gol',
     suspiciousChars: 'Caractere suspecte',
     markerValueUnsafe: 'Valoarea variabilei strică codificarea',
@@ -1080,6 +1081,13 @@ const ro = {
       zplMode: 'Mod de numărare',
       zplModeSF: 'Litere și cifre',
       zplModeSN: 'Doar cifre',
+    },
+    imagedb: {
+      content: 'Conținut',
+      widthDots: 'Lățime',
+      heightDots: 'Înălțime',
+      threshold: 'Prag monocrom',
+      placeholder: 'Lipiți o referință la un câmp din baza de date',
     },
     image: {
       source: 'Sursă imagine',

@@ -27,8 +27,8 @@ describe("registry isolation baseline", () => {
   });
 
 
-  it("registers 34 object types", () => {
-    expect(Object.keys(ObjectRegistry)).toHaveLength(34);
+  it("registers 35 object types", () => {
+    expect(Object.keys(ObjectRegistry)).toHaveLength(35);
   });
 
   // Exact membership, not just size: the sets are derived from each entry's

@@ -451,6 +451,7 @@ const lv = {
     barcodeTooSmall: 'Modulis pārāk mazs',
     textOverset: 'Teksts apgriezts',
     imageMissing: 'Attēls trūkst',
+    imageDbUnbound: 'Attēls nav sasaistīts',
     emptyContent: 'Lauks tukšs',
     suspiciousChars: 'Aizdomīgas rakstzīmes',
     markerValueUnsafe: 'Mainīgā vērtība pārkāpj kodējumu',
@@ -1080,6 +1081,13 @@ const lv = {
       zplMode: 'Skaitīšanas režīms',
       zplModeSF: 'Burti un cipari',
       zplModeSN: 'Tikai cipari',
+    },
+    imagedb: {
+      content: 'Saturs',
+      widthDots: 'Platums',
+      heightDots: 'Augstums',
+      threshold: 'Monohroma slieksnis',
+      placeholder: 'Ielīmējiet datubāzes lauka atsauci',
     },
     image: {
       source: 'Attēla avots',

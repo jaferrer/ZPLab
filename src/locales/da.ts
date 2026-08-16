@@ -451,6 +451,7 @@ const da = {
     barcodeTooSmall: 'Modul for lille',
     textOverset: 'Tekst afskåret',
     imageMissing: 'Billede mangler',
+    imageDbUnbound: 'Billede ikke bundet',
     emptyContent: 'Felt tomt',
     suspiciousChars: 'Mærkelige tegn',
     markerValueUnsafe: 'Variabelværdi bryder kodning',
@@ -1080,6 +1081,13 @@ const da = {
       zplMode: 'Optællingstilstand',
       zplModeSF: 'Bogstaver og tal',
       zplModeSN: 'Kun tal',
+    },
+    imagedb: {
+      content: 'Indhold',
+      widthDots: 'Bredde',
+      heightDots: 'Højde',
+      threshold: 'Mono-tærskel',
+      placeholder: 'Indsæt databasefeltreference',
     },
     image: {
       source: 'Billedkilde',

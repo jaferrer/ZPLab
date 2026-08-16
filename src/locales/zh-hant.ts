@@ -451,6 +451,7 @@ const zhHant = {
     barcodeTooSmall: '模組太小',
     textOverset: '文字截斷',
     imageMissing: '圖像缺失',
+    imageDbUnbound: '圖片未綁定',
     emptyContent: '欄位為空',
     suspiciousChars: '異常字元',
     markerValueUnsafe: '變數值破壞編碼',
@@ -1080,6 +1081,13 @@ const zhHant = {
       zplMode: '計數模式',
       zplModeSF: '字母和數字',
       zplModeSN: '僅數字',
+    },
+    imagedb: {
+      content: '內容',
+      widthDots: '寬度',
+      heightDots: '高度',
+      threshold: '單色閾值',
+      placeholder: '貼上資料庫欄位參照',
     },
     image: {
       source: '圖片來源',

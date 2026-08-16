@@ -451,6 +451,7 @@ const pl = {
     barcodeTooSmall: 'Moduł zbyt mały',
     textOverset: 'Tekst przycięty',
     imageMissing: 'Brak obrazu',
+    imageDbUnbound: 'Obraz niepowiązany',
     emptyContent: 'Pole puste',
     suspiciousChars: 'Podejrzane znaki',
     markerValueUnsafe: 'Wartość zmiennej łamie kodowanie',
@@ -1080,6 +1081,13 @@ const pl = {
       zplMode: 'Tryb liczenia',
       zplModeSF: 'Litery i cyfry',
       zplModeSN: 'Tylko cyfry',
+    },
+    imagedb: {
+      content: 'Zawartość',
+      widthDots: 'Szerokość',
+      heightDots: 'Wysokość',
+      threshold: 'Próg mono',
+      placeholder: 'Wklej odwołanie do pola bazy danych',
     },
     image: {
       source: 'Źródło obrazu',

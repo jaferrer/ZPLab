@@ -451,6 +451,7 @@ const et = {
     barcodeTooSmall: 'Moodul liiga väike',
     textOverset: 'Tekst lõigatud',
     imageMissing: 'Pilt puudub',
+    imageDbUnbound: 'Pilt sidumata',
     emptyContent: 'Väli tühi',
     suspiciousChars: 'Kahtlased märgid',
     markerValueUnsafe: 'Muutuja väärtus rikub kodeeringut',
@@ -1080,6 +1081,13 @@ const et = {
       zplMode: 'Loendusrežiim',
       zplModeSF: 'Tähed ja numbrid',
       zplModeSN: 'Ainult numbrid',
+    },
+    imagedb: {
+      content: 'Sisu',
+      widthDots: 'Laius',
+      heightDots: 'Kõrgus',
+      threshold: 'Mono lävi',
+      placeholder: 'Kleebi andmebaasivälja viide',
     },
     image: {
       source: 'Pildi allikas',

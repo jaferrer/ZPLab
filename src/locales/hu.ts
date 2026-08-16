@@ -451,6 +451,7 @@ const hu = {
     barcodeTooSmall: 'Modul túl kicsi',
     textOverset: 'Szöveg vágva',
     imageMissing: 'Kép hiányzik',
+    imageDbUnbound: 'A kép nincs összekötve',
     emptyContent: 'Mező üres',
     suspiciousChars: 'Gyanús karakterek',
     markerValueUnsafe: 'Változóérték megtöri a kódolást',
@@ -1080,6 +1081,13 @@ const hu = {
       zplMode: 'Számlálási mód',
       zplModeSF: 'Betűk és számjegyek',
       zplModeSN: 'Csak számjegyek',
+    },
+    imagedb: {
+      content: 'Tartalom',
+      widthDots: 'Szélesség',
+      heightDots: 'Magasság',
+      threshold: 'Monokróm küszöb',
+      placeholder: 'Illesszen be egy adatbázismező-hivatkozást',
     },
     image: {
       source: 'Képforrás',

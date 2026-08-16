@@ -451,6 +451,7 @@ const pt = {
     barcodeTooSmall: 'Módulo muito pequeno',
     textOverset: 'Texto cortado',
     imageMissing: 'Imagem ausente',
+    imageDbUnbound: 'Imagem não vinculada',
     emptyContent: 'Campo vazio',
     suspiciousChars: 'Caracteres estranhos',
     markerValueUnsafe: 'Valor quebra a codificação',
@@ -1080,6 +1081,13 @@ const pt = {
       zplMode: 'Modo de contagem',
       zplModeSF: 'Letras e dígitos',
       zplModeSN: 'Somente dígitos',
+    },
+    imagedb: {
+      content: 'Conteúdo',
+      widthDots: 'Largura',
+      heightDots: 'Altura',
+      threshold: 'Limiar mono',
+      placeholder: 'Cole uma referência de campo do banco de dados',
     },
     image: {
       source: 'Fonte da imagem',

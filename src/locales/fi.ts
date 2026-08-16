@@ -451,6 +451,7 @@ const fi = {
     barcodeTooSmall: 'Moduuli liian pieni',
     textOverset: 'Teksti katkaistu',
     imageMissing: 'Kuva puuttuu',
+    imageDbUnbound: 'Kuvaa ei ole sidottu',
     emptyContent: 'Kenttä tyhjä',
     suspiciousChars: 'Oudot merkit',
     markerValueUnsafe: 'Muuttujan arvo rikkoo koodauksen',
@@ -1080,6 +1081,13 @@ const fi = {
       zplMode: 'Laskentatila',
       zplModeSF: 'Kirjaimet ja numerot',
       zplModeSN: 'Vain numerot',
+    },
+    imagedb: {
+      content: 'Sisältö',
+      widthDots: 'Leveys',
+      heightDots: 'Korkeus',
+      threshold: 'Mono-kynnys',
+      placeholder: 'Liitä tietokantakentän viittaus',
     },
     image: {
       source: 'Kuvan lähde',

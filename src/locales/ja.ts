@@ -451,6 +451,7 @@ const ja = {
     barcodeTooSmall: 'モジュールが小さすぎる',
     textOverset: 'テキスト切れ',
     imageMissing: '画像なし',
+    imageDbUnbound: '画像が未紐付け',
     emptyContent: '空欄',
     suspiciousChars: '不審な文字',
     markerValueUnsafe: '変数値がエンコードを破損',
@@ -1080,6 +1081,13 @@ const ja = {
       zplMode: 'カウントモード',
       zplModeSF: '文字と数字',
       zplModeSN: '数字のみ',
+    },
+    imagedb: {
+      content: '内容',
+      widthDots: '幅',
+      heightDots: '高さ',
+      threshold: 'モノクロしきい値',
+      placeholder: 'データベースフィールド参照を貼り付け',
     },
     image: {
       source: '画像ソース',

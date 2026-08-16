@@ -10,6 +10,7 @@ import type { BoxProps } from './box';
 import type { EllipseProps } from './ellipse';
 import type { LineProps } from './line';
 import type { ImageProps } from './image';
+import type { ImageDbProps } from './imagedb';
 import type { UpcAProps } from './upca';
 import type { Ean8Props } from './ean8';
 import type { UpcEProps } from './upce';
@@ -52,6 +53,7 @@ export type LeafObject =
   | Leaf<'ellipse', EllipseProps>
   | Leaf<'line', LineProps>
   | Leaf<'image', ImageProps>
+  | Leaf<'imagedb', ImageDbProps>
   | Leaf<'upca', UpcAProps>
   | Leaf<'ean8', Ean8Props>
   | Leaf<'upce', UpcEProps>

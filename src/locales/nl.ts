@@ -451,6 +451,7 @@ const nl = {
     barcodeTooSmall: 'Module te klein',
     textOverset: 'Tekst afgesneden',
     imageMissing: 'Afbeelding ontbreekt',
+    imageDbUnbound: 'Afbeelding niet gekoppeld',
     emptyContent: 'Veld leeg',
     suspiciousChars: 'Rare tekens',
     markerValueUnsafe: 'Variabelwaarde breekt codering',
@@ -1080,6 +1081,13 @@ const nl = {
       zplMode: 'Telmodus',
       zplModeSF: 'Letters en cijfers',
       zplModeSN: 'Alleen cijfers',
+    },
+    imagedb: {
+      content: 'Inhoud',
+      widthDots: 'Breedte',
+      heightDots: 'Hoogte',
+      threshold: 'Mono-drempel',
+      placeholder: 'Plak een databaseveldverwijzing',
     },
     image: {
       source: 'Afbeeldingsbron',

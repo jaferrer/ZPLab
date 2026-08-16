@@ -16,6 +16,7 @@ const MINT = /\bdesignAsPageLabel\(|\bas PageLabel\b/;
 // function); production callers are pinned so a new one gets a conscious
 // page-scope check instead of silently passing a design label.
 const GENERATE_ZPL_CALLERS = [
+  "packages/core/src/lib/odooStoredFormat.ts",
   "packages/core/src/lib/zplGenerator.ts",
   "src/lib/printPreview.ts",
 ];

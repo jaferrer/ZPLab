@@ -451,6 +451,7 @@ const sv = {
     barcodeTooSmall: 'Modul för liten',
     textOverset: 'Text avklippt',
     imageMissing: 'Bild saknas',
+    imageDbUnbound: 'Bild ej bunden',
     emptyContent: 'Fält tomt',
     suspiciousChars: 'Konstiga tecken',
     markerValueUnsafe: 'Variabelvärde bryter kodning',
@@ -1080,6 +1081,13 @@ const sv = {
       zplMode: 'Räknemetod',
       zplModeSF: 'Bokstäver och siffror',
       zplModeSN: 'Endast siffror',
+    },
+    imagedb: {
+      content: 'Innehåll',
+      widthDots: 'Bredd',
+      heightDots: 'Höjd',
+      threshold: 'Mono-tröskel',
+      placeholder: 'Klistra in en databasfältreferens',
     },
     image: {
       source: 'Bildkälla',

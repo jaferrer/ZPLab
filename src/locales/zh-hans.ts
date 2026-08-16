@@ -451,6 +451,7 @@ const zhHans = {
     barcodeTooSmall: '模块太小',
     textOverset: '文本截断',
     imageMissing: '图像缺失',
+    imageDbUnbound: '图片未绑定',
     emptyContent: '字段为空',
     suspiciousChars: '异常字符',
     markerValueUnsafe: '变量值破坏编码',
@@ -1080,6 +1081,13 @@ const zhHans = {
       zplMode: '计数模式',
       zplModeSF: '字母和数字',
       zplModeSN: '仅数字',
+    },
+    imagedb: {
+      content: '内容',
+      widthDots: '宽度',
+      heightDots: '高度',
+      threshold: '单色阈值',
+      placeholder: '粘贴数据库字段引用',
     },
     image: {
       source: '图片来源',

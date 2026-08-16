@@ -686,7 +686,7 @@ describe('ObjectRegistry', () => {
     expect(rotatable).toEqual([
       'aztec', 'codabar', 'codablock', 'code11', 'code128', 'code39',
       'code49', 'code93', 'datamatrix', 'ean13', 'ean8', 'gs1databar',
-      'image', 'industrial2of5', 'interleaved2of5', 'logmars',
+      'image', 'imagedb', 'industrial2of5', 'interleaved2of5', 'logmars',
       'micropdf417', 'msi', 'pdf417', 'planet', 'plessey', 'postal',
       'qrcode', 'standard2of5', 'symbol', 'text', 'tlc39',
       'upcEanExtension', 'upca', 'upce',

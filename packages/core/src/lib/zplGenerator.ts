@@ -28,6 +28,7 @@ import { objectBoundsDots, type ObjectBoundsCtx } from './objectBounds';
 import { formatFontDownloadFromPath } from './customFonts';
 import { inlineGfaFor, imageEmitDims, type ImageProps } from '../registry/image';
 import { formatStoragePath } from './storagePath';
+import { generateOdooStoredFormat, ODOO_STORED_TEMPLATE_PATH } from './odooStoredFormat';
 
 function formatDownloadObject(m: CustomFontMapping): string | undefined {
   if (!m.embedInZpl || !m.path || !m.previewFontName) return undefined;
@@ -504,8 +505,11 @@ function emitPageBlock(
   return { block: result, head: head && headMatches(result, head) ? head : undefined };
 }
 
-/** R: is volatile RAM, matches single-run batch scope. */
-const BATCH_TEMPLATE_PATH = 'R:LBL.ZPL';
+/** R: is volatile RAM, matches single-run batch scope. Alias kept for the
+ *  recall-block references below; the stored-template path itself is now
+ *  the single-source `ODOO_STORED_TEMPLATE_PATH` (shared with the Odoo
+ *  bridge's `generateOdooStoredFormat`, which this function also calls). */
+const BATCH_TEMPLATE_PATH = ODOO_STORED_TEMPLATE_PATH;
 
 /** Store template via ^DF then emit one ^XA^XF...^XZ recall block per
  *  CSV row. Unmapped variables fall back to the template's ^FD default. */
@@ -521,13 +525,10 @@ export function generateBatchZpl(
   },
   columnMapping: { bindings: Record<string, string> },
 ): string {
-  const baseZpl = generateZPL(label, objects, variables);
-  // Inject after first ^XA (not at start) because ~DY/~SD preambles
-  // emit before ^XA and would skip a start-anchored match.
-  const templateStored = baseZpl.replace(
-    /\^XA\r?\n/,
-    `^XA\n^DF${BATCH_TEMPLATE_PATH}\n`,
-  );
+  // The stored-template half (model emit + ^DF header inject) is shared with
+  // the Odoo bridge's save path so the two can never diverge on how the
+  // template is stored.
+  const templateStored = generateOdooStoredFormat(label, objects, variables);
 
   const identity = (s: string) => s;
   // Excluded leaves aren't in the stored template, so don't source a transform

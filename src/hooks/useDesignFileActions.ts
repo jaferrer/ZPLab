@@ -3,6 +3,7 @@ import { useLabelStore } from "../store/labelStore";
 import { serializeDesign, designFileErrors } from "@zplab/core/lib/designFile";
 import { readFileAsText } from "../lib/readFile";
 import { pickFileText, pickViaMenu, saveTextFile, saveErrorMessage, DESIGN_FILTER } from "../lib/fileDialogs";
+import { isOdooMode } from "../integrations/odooMode";
 
 export function useDesignFileActions() {
   const label = useLabelStore((s) => s.label);
@@ -17,6 +18,7 @@ export function useDesignFileActions() {
   const loadInputRef = useRef<HTMLInputElement>(null);
 
   const handleNew = () => {
+    if (isOdooMode()) return;
     loadDesign({ widthMm: 100, heightMm: 60, dpmm: 8 }, [{ objects: [] }]);
   };
 
@@ -34,6 +36,7 @@ export function useDesignFileActions() {
   // No clear here: a cancelled pick must leave any existing error in place;
   // loadDesignText clears on a successful load instead.
   const handleOpen = () => {
+    if (isOdooMode()) return;
     pickViaMenu(
       loadInputRef,
       () => pickFileText(DESIGN_FILTER),

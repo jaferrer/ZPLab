@@ -38,7 +38,7 @@ const pkg = JSON.parse(
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/',
+  base: process.env.ZPLAB_ODOO_BUILD === '1' ? './' : '/',
   define: {
     __APP_VERSION__: JSON.stringify(pkg.version),
   },

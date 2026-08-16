@@ -451,6 +451,7 @@ const lt = {
     barcodeTooSmall: 'Modulis per mažas',
     textOverset: 'Tekstas apkarpytas',
     imageMissing: 'Trūksta vaizdo',
+    imageDbUnbound: 'Vaizdas nesusietas',
     emptyContent: 'Laukas tuščias',
     suspiciousChars: 'Įtartini simboliai',
     markerValueUnsafe: 'Kintamojo reikšmė laužo kodavimą',
@@ -1080,6 +1081,13 @@ const lt = {
       zplMode: 'Skaičiavimo režimas',
       zplModeSF: 'Raidės ir skaitmenys',
       zplModeSN: 'Tik skaitmenys',
+    },
+    imagedb: {
+      content: 'Turinys',
+      widthDots: 'Plotis',
+      heightDots: 'Aukštis',
+      threshold: 'Monochrominė riba',
+      placeholder: 'Įklijuokite duomenų bazės lauko nuorodą',
     },
     image: {
       source: 'Vaizdo šaltinis',

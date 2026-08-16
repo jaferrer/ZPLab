@@ -451,6 +451,7 @@ const fa = {
     barcodeTooSmall: 'ماژول خیلی کوچک',
     textOverset: 'متن برش‌خورده',
     imageMissing: 'تصویر ناموجود',
+    imageDbUnbound: 'تصویر متصل نشده',
     emptyContent: 'فیلد خالی',
     suspiciousChars: 'نویسه‌های مشکوک',
     markerValueUnsafe: 'مقدار متغیر کدگذاری را می‌شکند',
@@ -1080,6 +1081,13 @@ const fa = {
       zplMode: 'حالت شمارش',
       zplModeSF: 'حروف و ارقام',
       zplModeSN: 'فقط ارقام',
+    },
+    imagedb: {
+      content: 'محتوا',
+      widthDots: 'عرض',
+      heightDots: 'ارتفاع',
+      threshold: 'آستانه تک‌رنگ',
+      placeholder: 'یک مرجع فیلد پایگاه‌داده جای‌گذاری کنید',
     },
     image: {
       source: 'منبع تصویر',

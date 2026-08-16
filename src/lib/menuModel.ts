@@ -77,12 +77,16 @@ export interface MenuFlags {
   canRedo: boolean;
   /** Desktop convention only; a browser tab has no app-quit. */
   includeQuit: boolean;
+  /** True inside the Odoo iframe embed (?embed=odoo): New and Open Design are
+   *  disabled there because the document's lifecycle is owned by the Odoo host
+   *  (ODOO_INIT/save protocol), not by local file actions. */
+  odooEmbed: boolean;
 }
 
 export function buildMenuModel(t: Translations, f: MenuFlags): MenuModel {
   const file: MenuSection[] = [
     [
-      { id: 'new', label: t.app.newDesign, enabled: true },
+      { id: 'new', label: t.app.newDesign, enabled: !f.odooEmbed },
       { id: 'addPage', label: t.app.addPage, enabled: true },
     ],
     [{ id: 'importZpl', label: t.app.importZpl, enabled: true }],
@@ -98,7 +102,7 @@ export function buildMenuModel(t: Translations, f: MenuFlags): MenuModel {
         : []),
     ],
     [
-      { id: 'openDesign', label: t.app.openDesign, enabled: true },
+      { id: 'openDesign', label: t.app.openDesign, enabled: !f.odooEmbed },
       { id: 'saveDesign', label: t.app.saveDesign, enabled: f.hasObjects },
       f.connectDataWizard
         ? { id: 'connectData' as const, label: t.connectData.title, enabled: true }
